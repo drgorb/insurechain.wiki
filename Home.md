@@ -4,6 +4,7 @@ Roles:
 Admin, insurance, retailer, everyone
 
 Pages:
+* Welcome page - everyone
 * Insurance registration - admin
 * Retailer registration request - everyone
 * Retailer registration confirmation - insurance
